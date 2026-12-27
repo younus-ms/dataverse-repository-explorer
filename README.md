@@ -1,4 +1,7 @@
 # مستكشف داتافيرس — Dataverse repository explorer
+
+![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
+
 ### تطبيق تحليلي ومحاكاة من شبكة مستودعات داتافيرس — ملف HTML واحد يعمل بدون إنترنت
 
 ---
