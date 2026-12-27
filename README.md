@@ -2,6 +2,9 @@
 
 ![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
 
+**أسئلة يجيبها:** أي المستودعات تنمو؟ وأيها توقف عن استقبال الإيداعات؟
+**Questions it answers:** Which repositories are growing, and which stopped accepting deposits?
+
 ### تطبيق تحليلي ومحاكاة من شبكة مستودعات داتافيرس — ملف HTML واحد يعمل بدون إنترنت
 
 ---
@@ -174,3 +177,19 @@ CODE-GUIDE.md             how every part of the code works
 - All numbers are Latin digits (1,234.5) in both languages so they paste into Excel cleanly.
 - The CSV button writes UTF-8 with a BOM so Arabic opens correctly in Excel.
 - Some figures come from the project page or the official list rather than from an API; the app separates the two everywhere.
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+# ثم افتح http://localhost:8000/app/Dataverse.html في المتصفح
+```
+
+نفس الخطوات من شِل: السكربت يبدأ سيرفر محلي على المنفذ 8000 (غيّره بـ `PORT=9000 bash run.sh`).
+
+```bash
+bash run.sh
+# then open http://localhost:8000/app/Dataverse.html in the browser
+```
+
+The same steps from a shell: the script starts a local server on port 8000 (change it with `PORT=9000 bash run.sh`).
