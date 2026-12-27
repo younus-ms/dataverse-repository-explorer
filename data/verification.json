@@ -1,0 +1,269 @@
+{
+ "generated": "2026-12-26T17:48:36Z",
+ "figures": {
+  "repositories_listed": 152,
+  "countries": 45,
+  "measured_repositories": 98,
+  "measured_datasets": 516666,
+  "harvard_datasets": 121613,
+  "list_figure_repositories": 25,
+  "list_figure_sum": 42361,
+  "no_figure_repositories": 28,
+  "documented_total": 680640,
+  "egypt_datasets": 130,
+  "egypt_holders": 10,
+  "peer_saudi_arabia": 147,
+  "peer_morocco": 99,
+  "peer_jordan": 80,
+  "peer_turkey": 369,
+  "peer_south_africa": 951,
+  "peer_lebanon": 81,
+  "text_egypt": 267,
+  "egypt_rows": 125,
+  "egypt_only": 11,
+  "egypt_global": 88,
+  "egypt_files": 1619,
+  "borealis_egypt": 73,
+  "meldat_egypt": 19,
+  "subject_top": 78,
+  "subject_top_name": "Social Sciences",
+  "arp_datasets": 60361,
+  "arp_after_jump": 60363,
+  "dans_archaeology": 177786,
+  "zero_repositories": 3,
+  "recount_total": 87881,
+  "network_last_month": 379115,
+  "network_adjusted": 291234,
+  "list_api_disagreements": 3
+ },
+ "page_checks": [
+  {
+   "analysis": 1,
+   "figure": "documented_total",
+   "value": 680640,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 1,
+   "figure": "measured_datasets",
+   "value": 516666,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 1,
+   "figure": "harvard_datasets",
+   "value": 121613,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 1,
+   "figure": "countries",
+   "value": 45,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 11,
+   "figure": "measured_repositories",
+   "value": 98,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 28,
+   "figure": "egypt_datasets",
+   "value": 130,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 28,
+   "figure": "egypt_holders",
+   "value": 10,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 29,
+   "figure": "egypt_only",
+   "value": 11,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 29,
+   "figure": "egypt_global",
+   "value": 88,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 30,
+   "figure": "borealis_egypt",
+   "value": 73,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 33,
+   "figure": "text_egypt",
+   "value": 267,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 18,
+   "figure": "network_last_month",
+   "value": 379115,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 19,
+   "figure": "recount_total",
+   "value": 87881,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 19,
+   "figure": "network_adjusted",
+   "value": 291234,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 20,
+   "figure": "arp_after_jump",
+   "value": 60363,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 65,
+   "figure": "list_api_disagreements",
+   "value": 3,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 66,
+   "figure": "zero_repositories",
+   "value": 3,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 36,
+   "figure": "egypt_files",
+   "value": 1619,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 1,
+   "figure": "no_figure_repositories",
+   "value": 28,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 34,
+   "figure": "peer_saudi_arabia",
+   "value": 147,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 34,
+   "figure": "peer_morocco",
+   "value": 99,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 34,
+   "figure": "peer_jordan",
+   "value": 80,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 34,
+   "figure": "peer_turkey",
+   "value": 369,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 34,
+   "figure": "peer_south_africa",
+   "value": 951,
+   "shown_in_page": true
+  },
+  {
+   "analysis": 34,
+   "figure": "peer_lebanon",
+   "value": 81,
+   "shown_in_page": true
+  }
+ ],
+ "live_checks": [
+  {
+   "repository": "Borealis",
+   "stored": 25307,
+   "live": 25307,
+   "note": null,
+   "match": true,
+   "protected": false
+  },
+  {
+   "repository": "Borealis · Egypt filter",
+   "stored": 73,
+   "live": 73,
+   "match": true
+  },
+  {
+   "repository": "DataverseNL",
+   "stored": 9945,
+   "live": 9945,
+   "note": null,
+   "match": true,
+   "protected": false
+  },
+  {
+   "repository": "DataverseNO",
+   "stored": 2392,
+   "live": 2392,
+   "note": null,
+   "match": true,
+   "protected": false
+  },
+  {
+   "repository": "bonndata",
+   "stored": 10435,
+   "live": 10435,
+   "note": null,
+   "match": true,
+   "protected": false
+  },
+  {
+   "repository": "Yale Dataverse",
+   "stored": 349,
+   "live": 349,
+   "note": null,
+   "match": true,
+   "protected": false
+  },
+  {
+   "repository": "CIRAD Dataverse",
+   "stored": 1024,
+   "live": null,
+   "note": "URLError:<urlopen error [Errno 104] Connection reset by peer>",
+   "match": false,
+   "protected": true
+  },
+  {
+   "repository": "MELDATA",
+   "stored": 627,
+   "live": 627,
+   "note": null,
+   "match": true,
+   "protected": false
+  },
+  {
+   "repository": "Dataverse e-cienciaDatos",
+   "stored": 2026,
+   "live": null,
+   "note": null,
+   "match": false,
+   "protected": true
+  }
+ ],
+ "page_checks_passed": 25,
+ "page_checks_total": 25,
+ "live_checks_passed": 7,
+ "live_checks_protected": 2,
+ "live_checks_failed": 0,
+ "live_checks_total": 9
+}

@@ -1,0 +1,1210 @@
+[
+ {
+  "name": "Abacus",
+  "meta": "Canada · since 2014",
+  "desc": "Open for researchers associated with British Columbia universities to deposit data.",
+  "stats": "",
+  "url": "https://abacus.library.ubc.ca/",
+  "cx": "157.64"
+ },
+ {
+  "name": "ACSS Dataverse",
+  "meta": "Lebanon · since 2019",
+  "desc": "The ACSS Dataverse is an initiative of the Arab Council for the Social Sciences, in collaboration with the Odum Institute for Research in Social Science at the University of North Carolina at Chape…",
+  "stats": "",
+  "url": "https://dataverse.theacss.org/",
+  "cx": "598.57"
+ },
+ {
+  "name": "ADA Dataverse",
+  "meta": "Australia · since 2017",
+  "desc": "The Australian Data Archive provides a national service for collecting, preserving, publishing and accessing digital research data.",
+  "stats": "",
+  "url": "https://dataverse.ada.edu.au/",
+  "cx": "914.12"
+ },
+ {
+  "name": "ADP - Slovenian Social Science Data Archives",
+  "meta": "Slovenia · since 2020",
+  "desc": "Slovenian Social Science Data Archives (ADP) was established in 1997 as an organizational unit of the Social Sciences Research Institute at the Faculty of Social Sciences, University of Ljubljana.",
+  "stats": "391 datasets · 1,598 files · 20,259 downloads",
+  "url": "https://dataverse.adp.fdv.uni-lj.si/",
+  "cx": "540.29"
+ },
+ {
+  "name": "Arca Dados",
+  "meta": "Brazil · since 2020",
+  "desc": "Arca Dados is Fiocruz&#x27;s official repository to archive, publish, disseminate, preserve and share digital research data produced by the Fiocruz community or in partnership with other research instit…",
+  "stats": "797 datasets · 195.4K files · 1.7M downloads",
+  "url": "https://arcadados.fiocruz.br/",
+  "cx": "379.87"
+ },
+ {
+  "name": "ARP",
+  "meta": "Hungary · since 2020",
+  "desc": "The repository was originally created as Concorda, an ad-hoc initiative for data exchange during the Covid-19 pandemic by HUN-REN Institute for Computer Science and Control (SZTAKI) and HUN-REN Wig…",
+  "stats": "56,923 datasets · 1.2M files · 1M downloads",
+  "url": "https://repo.researchdata.hu/",
+  "cx": "552.92"
+ },
+ {
+  "name": "ASU Library Research Data Repository",
+  "meta": "USA · since 2020",
+  "desc": "ASU Library&#x27;s research data repository (powered by Harvard’s Dataverse software) helps ASU affiliated researchers share, store, preserve, cite, explore, and make research data accessible and discov…",
+  "stats": "98 datasets · 16,036 files · 388.4K downloads",
+  "url": "https://dataverse.asu.edu/",
+  "cx": "189.09"
+ },
+ {
+  "name": "AUSSDA Dataverse",
+  "meta": "Austria · since 2017",
+  "desc": "AUSSDA - The Austrian Social Science Data Archive makes social science data accessible, creating opportunities for research and data reuse, benefitting science and society.",
+  "stats": "1,631 datasets · 4,894 files · 285.9K downloads",
+  "url": "https://data.aussda.at/",
+  "cx": "545.45"
+ },
+ {
+  "name": "BioData.pt Data Management Portal (DMPortal)",
+  "meta": "Portugal · since 2020",
+  "desc": "DMPortal is offered by BioData.pt, the Portuguese biological data infrastructure and national node of ELIXIR.",
+  "stats": "235 datasets · 225 files · 5,892 downloads",
+  "url": "https://dmportal.biodata.pt/",
+  "cx": "474.61"
+ },
+ {
+  "name": "bonndata",
+  "meta": "Germany · since 2023",
+  "desc": "bonndata is a state-of-the-art, cross-disciplinary research data repository designed for scientists at the University of Bonn.",
+  "stats": "10,435 datasets · 52,472 files · 1M downloads",
+  "url": "https://bonndata.uni-bonn.de/",
+  "cx": "519.69"
+ },
+ {
+  "name": "Borealis",
+  "meta": "Canada · since 2012",
+  "desc": "Open for researchers and organizations associated with subscribing Canadian universities to deposit data.",
+  "stats": "25,307 datasets · 648.8K files · 44.5M downloads",
+  "url": "https://borealisdata.ca/",
+  "cx": "279.49"
+ },
+ {
+  "name": "Botswana Harvard Data",
+  "meta": "Botswana · since 2019",
+  "desc": "The Botswana Harvard AIDS Institute Partneship is a world-renowned educational institution of excellence in research and education pertinent to HIV/AIDS and other emerging public health challenges.",
+  "stats": "0 datasets · 0 files · 0 downloads",
+  "url": "https://dataverse.bhp.org.bw/",
+  "cx": "571.96"
+ },
+ {
+  "name": "BRIN Dataverse",
+  "meta": "Indonesia · since 2018",
+  "desc": "The Repositori Ilmiah Nasional (RIN) is a means to share, preserve, cite, explore, and analyze research data.",
+  "stats": "5,571 datasets · 144K files · 1.3M downloads",
+  "url": "https://data.brin.go.id/",
+  "cx": "796.72"
+ },
+ {
+  "name": "BSC Dataverse",
+  "meta": "Spain · since 2025",
+  "desc": "The BSC Dataverse is the institutional research data and metadata repository of the Barcelona Supercomputing Center - Centro Nacional de Supercomputación (BSC-CNS).",
+  "stats": "120 datasets · 6,966 files · 173.1K downloads",
+  "url": "https://dataverse.bsc.es/",
+  "cx": "505.87"
+ },
+ {
+  "name": "CedapDados",
+  "meta": "Brazil · since 2025",
+  "desc": "CEDAP Dados is a research data repository at the Universidade Federal do Rio Grande do Sul, linked to research groups of the PPGCIN, supporting the production, preservation, and sharing of data in…",
+  "stats": "",
+  "url": "https://cedapdados.ufrgs.br/",
+  "cx": "357.38"
+ },
+ {
+  "name": "Centro Brasileiro de Pesquisas Físicas - CBPF",
+  "meta": "Brazil · since 2021",
+  "desc": "Brazilian Center for Research in Physics",
+  "stats": "9 datasets · 43 files · 211 downloads",
+  "url": "https://dataverse.cbpf.br/",
+  "cx": "380.07"
+ },
+ {
+  "name": "CESA | Repositorio de datos académicos",
+  "meta": "Colombia · since 2023",
+  "desc": "Discover the data on entrepreneurship projects, innovation plans, digital transformation proposals, consumers, and financial markets.",
+  "stats": "11 datasets · 32 files · 489 downloads",
+  "url": "https://opendata.cesa.edu.co/",
+  "cx": "294.26"
+ },
+ {
+  "name": "CIDACS",
+  "meta": "Brazil · since 2020",
+  "desc": "Fiocruz-BA data repository publishes epidemiological data and research from all over Brazil",
+  "stats": "410 datasets · 823 files · 29,442 downloads",
+  "url": "https://dataverse.cidacs.org/",
+  "cx": "393.37"
+ },
+ {
+  "name": "CIFOR",
+  "meta": "Indonesia · since 2015",
+  "desc": "Center for International Forestry Research (CIFOR) Dataverse",
+  "stats": "315 datasets · 2,198 files · 129.5K downloads",
+  "url": "https://data.cifor.org/",
+  "cx": "796.68"
+ },
+ {
+  "name": "CIMMYT Research Data",
+  "meta": "Mexico · since 2016",
+  "desc": "Free, open access repository of research data and software produced and developed by CIMMYT scientists.",
+  "stats": "1,181 datasets · 12,580 files · 761.7K downloads",
+  "url": "https://data.cimmyt.org/",
+  "cx": "225.43"
+ },
+ {
+  "name": "CIRAD Dataverse",
+  "meta": "France · since 2018",
+  "desc": "Organisme français de recherche agronomique et de coopération internationale pour le développement durable des régions tropicales et méditerranéennes, les activités du CIRAD relèvent des sciences d…",
+  "stats": "1,017 datasets · 12,552 files · 288.9K downloads",
+  "url": "https://dataverse.cirad.fr/",
+  "cx": "510.75"
+ },
+ {
+  "name": "CORA. Research Data Repository (RDR)",
+  "meta": "Spain · since 2021",
+  "desc": "CORA. Research Data Repository (RDR) is a federated and multidisciplinary data repository that allows Catalan universities, CERCA research centers and other entities that carry out research to publ…",
+  "stats": "2,689 datasets · 287.2K files · 12.1M downloads",
+  "url": "https://dataverse.csuc.cat/",
+  "cx": "505.87"
+ },
+ {
+  "name": "CoronaWhy Dataverse",
+  "meta": "Netherlands · since 2020",
+  "desc": "Research data repository of the CoronaWhy, globally distributed, volunteer-powered research organisation, trying to assist the medical community’s ability to answer key questions related to COVID-1…",
+  "stats": "",
+  "url": "https://datasets.coronawhy.org/",
+  "cx": "511.95"
+ },
+ {
+  "name": "CROSSDA",
+  "meta": "Croatia · since 2020",
+  "desc": "The Croatian Social Science Data Archive (CROSSDA) is a national infrastructure public service whose role is to ensure the long-term preservation and dissemination of social science research data.",
+  "stats": "42 datasets · 291 files · 35,996 downloads",
+  "url": "https://data.crossda.hr/",
+  "cx": "544.37"
+ },
+ {
+  "name": "CSDA Dataverse",
+  "meta": "Czechia · since 2024",
+  "desc": "The Czech Social Science Data Archive (CSDA) is a national data services center for the social sciences, which acquires, processes, documents, and stores digital data files from scientific projects…",
+  "stats": "1,294 datasets · 8,918 files · 96,686 downloads",
+  "url": "https://archivdv.soc.cas.cz/",
+  "cx": "540.05"
+ },
+ {
+  "name": "CUHK Research Data Repository",
+  "meta": "Hong Kong · since 2021",
+  "desc": "The CUHK Research Data Repository serves as an institutional research data repository for The Chinese University of Hong Kong (CUHK).",
+  "stats": "446 datasets · 28,749 files · 218.9K downloads",
+  "url": "https://researchdata.cuhk.edu.hk/",
+  "cx": "817.24"
+ },
+ {
+  "name": "DADOS IPB",
+  "meta": "Portugal · since 2022",
+  "desc": "The data repository of the Instituto Politécnico de Bragança aims to store, preserve, share and manage research data generated by the academic community.",
+  "stats": "33 datasets · 9,658 files · 111.1K downloads",
+  "url": "https://dados.ipb.pt/",
+  "cx": "481.2"
+ },
+ {
+  "name": "Dane Badawcze UW",
+  "meta": "Poland · since 2023",
+  "desc": "Dane Badawcze UW - University of Warsaw Research Data Repository allows free and long-term archiving and open sharing of research data from all scientific disciplines, including data produced as pa…",
+  "stats": "708 datasets · 10,350 files · 78,175 downloads",
+  "url": "https://danebadawcze.uw.edu.pl/",
+  "cx": "558.39"
+ },
+ {
+  "name": "DANS Data Station Archaeology",
+  "meta": "Netherlands · since 2022",
+  "desc": "DANS has launched the Data Station Archeology for the Dutch archaeological research community interested in storing, finding, sharing and publishing their data online.",
+  "stats": "177.8K datasets · 5.5M files · 12.9M downloads",
+  "url": "https://archaeology.datastations.nl/",
+  "cx": "511.95"
+ },
+ {
+  "name": "DANS Data Station Life Sciences",
+  "meta": "Netherlands · since 2023",
+  "desc": "Domain-specific data repository for the Life Sciences, covering all disciplines from the health, medical as well as the green life sciences.",
+  "stats": "1,131 datasets · 60,266 files · 1M downloads",
+  "url": "https://lifesciences.datastations.nl/",
+  "cx": "512.07"
+ },
+ {
+  "name": "DANS Data Station Physical and Technical Sciences",
+  "meta": "Netherlands · since 2023",
+  "desc": "Domain-specific data repository for research data from the Physical and Technical sciences.",
+  "stats": "910 datasets · 234.5K files · 3.7M downloads",
+  "url": "https://phys-techsciences.datastations.nl/",
+  "cx": "511.95"
+ },
+ {
+  "name": "DANS Data Station Social Sciences and Humanities",
+  "meta": "Netherlands · since 2023",
+  "desc": "The Data Station Social Sciences and Humanities is a service of DANS.",
+  "stats": "8,180 datasets · 500.9K files · 13.1M downloads",
+  "url": "https://ssh.datastations.nl/",
+  "cx": "511.95"
+ },
+ {
+  "name": "dare",
+  "meta": "Germany · since 2022",
+  "desc": "/dare/ (short for data repository) is the central institutional repository for research data at the Carl von Ossietzky University of Oldenburg.",
+  "stats": "84 datasets · 14,208 files · 81,929 downloads",
+  "url": "https://dare.uol.de/",
+  "cx": "522.73"
+ },
+ {
+  "name": "Dartmouth Dataverse",
+  "meta": "USA · since 2020",
+  "desc": "",
+  "stats": "101 datasets · 4,121 files · 86,069 downloads",
+  "url": "https://dataverse.dartmouth.edu/",
+  "cx": "299.2"
+ },
+ {
+  "name": "DaRUS",
+  "meta": "Germany · since 2019",
+  "desc": "DaRUS, the data repository of the University of Stuttgart, offers a secure location for research data and codes of members or partners of the University of Stuttgart.",
+  "stats": "2,593 datasets · 209.7K files · 11M downloads",
+  "url": "https://darus.uni-stuttgart.de/",
+  "cx": "525.48"
+ },
+ {
+  "name": "Data Suds",
+  "meta": "France · since 2019",
+  "desc": "Hosted by IRD, a french public research institution, who defends an original model of equitable scientific partnership with the countries of the South and an interdisciplinary and citizen science,…",
+  "stats": "498 datasets · 8,920 files · 269.6K downloads",
+  "url": "https://dataverse.ird.fr/",
+  "cx": "514.91"
+ },
+ {
+  "name": "data.sciencespo",
+  "meta": "France · since 2016",
+  "desc": "Open for researchers and organizations associated with French universities to deposit data.",
+  "stats": "582 datasets · 9,230 files · 184.6K downloads",
+  "url": "https://data.sciencespo.fr/",
+  "cx": "506.47"
+ },
+ {
+  "name": "DATADOI",
+  "meta": "Estonia · since 2026",
+  "desc": "DATADOI is a multidisciplinary open repository for sharing and publishing research data.",
+  "stats": "472 datasets · 3,313 files · 421.8K downloads",
+  "url": "https://datadoi.ee/",
+  "cx": "574.23"
+ },
+ {
+  "name": "DataPB",
+  "meta": "Brazil · since 2025",
+  "desc": "DATAPB is an open research data repository aligned with the CARE and FAIR principles, co-funded by public and international institutions, community-governed, and open to data deposits from any disc…",
+  "stats": "68 datasets · 280 files · 14,736 downloads",
+  "url": "https://dataverse.ideal.ufpb.br/",
+  "cx": "403.16"
+ },
+ {
+  "name": "dataportal.ing.pan.pl",
+  "meta": "Poland · since 2024",
+  "desc": "IGS PAS Data Portal is an open data repository of Institute of Geological Sciences Polish Academy of Sciences.",
+  "stats": "46 datasets · 1,504 files · 11,593 downloads",
+  "url": "https://dataportal.ing.pan.pl/",
+  "cx": "558.31"
+ },
+ {
+  "name": "DataRepositoriUM",
+  "meta": "Portugal · since 2019",
+  "desc": "Institutional Data Repository of the University of Minho.",
+  "stats": "",
+  "url": "https://datarepositorium.sdum.uminho.pt/",
+  "cx": "476.68"
+ },
+ {
+  "name": "DataSpace@HKUST",
+  "meta": "Hong Kong · since 2016",
+  "desc": "",
+  "stats": "155 datasets · 1,473 files · 71,489 downloads",
+  "url": "https://dataspace.ust.hk/",
+  "cx": "817.41"
+ },
+ {
+  "name": "Dataverse e-cienciaDatos",
+  "meta": "Spain · since 2017",
+  "desc": "e-cienciaDatos is a multidisciplinary data repository that houses the scientific datasets of researchers from the public universities of the Community of Madrid and the UNED, members of the Consorc…",
+  "stats": "2,026 datasets · 42,993 files · 878.9K downloads",
+  "url": "https://edatos.consorciomadrono.es/",
+  "cx": "489.59"
+ },
+ {
+  "name": "DataverseLV",
+  "meta": "Latvia · since 2025",
+  "desc": "DataverseLV is a secure and sustainable repository for Latvian researchers to deposit, preserve, and share research data in line with Open Science and FAIR principles.",
+  "stats": "108 datasets · 916 files · 16,778 downloads",
+  "url": "https://dv.dataverse.lv/",
+  "cx": "566.97"
+ },
+ {
+  "name": "DataverseNL",
+  "meta": "Netherlands · since 2013",
+  "desc": "DataverseNL is a data repository hosted by DANS.",
+  "stats": "9,945 datasets · 367.5K files · 33.7M downloads",
+  "url": "https://dataverse.nl/",
+  "cx": "512.07"
+ },
+ {
+  "name": "DataverseNO",
+  "meta": "Norway · since 2017",
+  "desc": "DataverseNO is a national, generalist repository for open research data from researchers from Norwegian research institutions.",
+  "stats": "2,392 datasets · 149.4K files · 4.4M downloads",
+  "url": "https://dataverse.no/",
+  "cx": "552.65"
+ },
+ {
+  "name": "DataverseUA",
+  "meta": "Ukraine · since 2024",
+  "desc": "Development of the Open Data Repository &quot;DataverseUA&quot; for the National Academy of Sciences of Ukraine carried out within the framework of the scientific and technical project of the NAS of Ukraine…",
+  "stats": "121 datasets · 2,047 files · 179.4K downloads",
+  "url": "https://opendata.nas.gov.ua/",
+  "cx": "584.76"
+ },
+ {
+  "name": "DATICE",
+  "meta": "Iceland · since 2020",
+  "desc": "DATICE is a data service and archive for Icelandic social science research data",
+  "stats": "47 datasets · 272 files · 23,858 downloads",
+  "url": "https://dataverse.rhi.hi.is/",
+  "cx": "439.03"
+ },
+ {
+  "name": "Datos para Resiliencia",
+  "meta": "Chile · since 2024",
+  "desc": "Datos para resiliencia is a platform developed by the Chilean Institute for Disaster Resilience (Itrend) that is designed to facilitate the use of data associated with disaster risk management (DRM…",
+  "stats": "236 datasets · 16,114 files · 198.9K downloads",
+  "url": "https://datospararesiliencia.cl/",
+  "cx": "303.84"
+ },
+ {
+  "name": "DeiC Dataverse",
+  "meta": "Denmark · since 2024",
+  "desc": "DeiC Dataverse is the Danish National Repository for Research Data and is available to all universities in Denmark.",
+  "stats": "15 datasets · 465 files · 23,564 downloads",
+  "url": "https://dataverse.deic.dk/",
+  "cx": "534.92"
+ },
+ {
+  "name": "Domus Dados",
+  "meta": "Brazil · since 2019",
+  "desc": "Repositório de dados de pesquisa Unifesp",
+  "stats": "128 datasets · 658 files · 8,210 downloads",
+  "url": "https://domusdados.unifesp.br/",
+  "cx": "370.03"
+ },
+ {
+  "name": "DR-NTU (Data)",
+  "meta": "Singapore · since 2017",
+  "desc": "The institutional open access research data repository for Nanyang Technological University (NTU).",
+  "stats": "2,155 datasets · 96,047 files · 1.5M downloads",
+  "url": "https://researchdata.ntu.edu.sg/",
+  "cx": "788.01"
+ },
+ {
+  "name": "DUnAs",
+  "meta": "Portugal · since 2022",
+  "desc": "DUnAs is the institutional research data repository of the University of Aveiro.",
+  "stats": "",
+  "url": "https://dunas.ua.pt/",
+  "cx": "475.95"
+ },
+ {
+  "name": "Edmond",
+  "meta": "Germany · since 2022",
+  "desc": "Edmond is a research data repository for Max Planck researchers.",
+  "stats": "1,944 datasets · 222.8K files · 4.5M downloads",
+  "url": "https://edmond.mpdl.mpg.de/",
+  "cx": "532.15"
+ },
+ {
+  "name": "FGV Dataverse",
+  "meta": "Brazil · since 2021",
+  "desc": "",
+  "stats": "65 datasets · 935 files · 57,966 downloads",
+  "url": "https://dataverse.fgv.br/",
+  "cx": "380.06"
+ },
+ {
+  "name": "Florida International University Research Data Portal",
+  "meta": "USA · since 2020",
+  "desc": "The FIU Research Data Portal serves as an inter-disciplinary data archive to support access and reuse of research data produced at FIU.",
+  "stats": "129 datasets · 9,997 files · 58,410 downloads",
+  "url": "https://dataverse.fiu.edu/",
+  "cx": "276.68"
+ },
+ {
+  "name": "Fudan University",
+  "meta": "China · since 2014",
+  "desc": "Open for Fudan University affiliated researchers to deposit data.",
+  "stats": "",
+  "url": "https://dvn.fudan.edu.cn/",
+  "cx": "837.5"
+ },
+ {
+  "name": "George Mason University Dataverse",
+  "meta": "USA · since 2021",
+  "desc": "George Mason University Libraries Dataverse publishes, shares, and preserves data of enduring value produced by George Mason faculty, staff, and students.",
+  "stats": "79 datasets · 3,992 files · 1.8M downloads",
+  "url": "https://dataverse.orc.gmu.edu/",
+  "cx": "285.26"
+ },
+ {
+  "name": "Gustave Eiffel University Dataverse",
+  "meta": "France · since 2017",
+  "desc": "Les données de recherche de l&#x27;Université Gustave Eiffel",
+  "stats": "",
+  "url": "https://data.univ-gustave-eiffel.fr/",
+  "cx": "507.19"
+ },
+ {
+  "name": "Göttingen Research Online",
+  "meta": "Germany · since 2019",
+  "desc": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus.",
+  "stats": "2,675 datasets · 92,984 files · 3.5M downloads",
+  "url": "https://data.goettingen-research-online.de/",
+  "cx": "527.59"
+ },
+ {
+  "name": "Health Study Hub",
+  "meta": "Germany · since 2020",
+  "desc": "The Health Study Hub helps connects data providers with data consumers in the domain of clinical, public health and epidemiologic health research to foster reuse.",
+  "stats": "56,260 datasets · 747 files · 7,283 downloads",
+  "url": "https://health-study-hub.de/",
+  "cx": "519.21"
+ },
+ {
+  "name": "HeiDATA",
+  "meta": "Germany · since 2014",
+  "desc": "Open for Heidelberg University affiliated researchers to deposit data.",
+  "stats": "823 datasets · 15,649 files · 3M downloads",
+  "url": "https://heidata.uni-heidelberg.de/",
+  "cx": "524.09"
+ },
+ {
+  "name": "IBICT",
+  "meta": "Brazil · since 2015",
+  "desc": "The network Cariniana, cariniana.ibict.br,  is funded entirely by the Brazilian government and in particular by MCTI (Ministério da Ciência, Tecnologia e Inovação).",
+  "stats": "182 datasets · 485 files · 2,398 downloads",
+  "url": "https://repositoriopesquisas.ibict.br/",
+  "cx": "367"
+ },
+ {
+  "name": "ICRISAT",
+  "meta": "India · since 2012",
+  "desc": "International Crops Research Institute for the Semi-Arid Tropics.",
+  "stats": "453 datasets · 3,272 files · 92,514 downloads",
+  "url": "https://dataverse.icrisat.org/",
+  "cx": "718.02"
+ },
+ {
+  "name": "ICWSM",
+  "meta": "Germany · since 2018",
+  "desc": "Datasets from the International AAAI Conference on Web and Social Media (ICWSM).",
+  "stats": "",
+  "url": "https://dataverse.mpi-sws.org/",
+  "cx": "160.62"
+ },
+ {
+  "name": "IDSC Dataverse",
+  "meta": "Germany · since 2024",
+  "desc": "The IDSC Dataverse is the Data Repository of the IDSC - International Data Service Center of IZA - Institute of Labor Economics.",
+  "stats": "",
+  "url": "https://dataverse.iza.org/",
+  "cx": "519.75"
+ },
+ {
+  "name": "IFDC Dataverse",
+  "meta": "USA · since 2021",
+  "desc": "Over the years, IFDC has conducted numerous research and demonstration trials across its global programs and projects.",
+  "stats": "388 datasets · 388 files · 16,657 downloads",
+  "url": "https://dataverse.ifdc.org/",
+  "cx": "256.52"
+ },
+ {
+  "name": "IISH Dataverse",
+  "meta": "Netherlands · since 2015",
+  "desc": "The IISH Dataverse contains micro-, meso-, and macro-level datasets on social and economic history.",
+  "stats": "",
+  "url": "https://datasets.iisg.amsterdam/",
+  "cx": "513.72"
+ },
+ {
+  "name": "Indata",
+  "meta": "Ecuador · since 2020",
+  "desc": "CEDIA&#x27;s Research Data Repository preserves, disseminates and gives access to research data generated by its academics and researchers.",
+  "stats": "3 datasets · 13 files · 328 downloads",
+  "url": "https://indata.cedia.edu.ec/",
+  "cx": "280.53"
+ },
+ {
+  "name": "Institute of Russian Literature Dataverse",
+  "meta": "Russia · since 2020",
+  "desc": "An institutional repository hosted by the Institute of Russian Literature (Pushkinskij Dom) of the Russian Academy of Sciences at Saint Petersburg.",
+  "stats": "51 datasets · 933 files · 91,894 downloads",
+  "url": "https://dataverse.pushdom.ru/",
+  "cx": "584.17"
+ },
+ {
+  "name": "International Potato Center",
+  "meta": "Peru · since 2019",
+  "desc": "Centro Internacional De La Papa (International Potato Center) is a member of the CGIAR Consortium, an international organization made up of 15 centers engaged in research for a food secure future.",
+  "stats": "1,018 datasets · 6,642 files · 161.2K downloads",
+  "url": "https://data.cipotato.org/",
+  "cx": "286.26"
+ },
+ {
+  "name": "ioerDATA",
+  "meta": "Germany · since 2025",
+  "desc": "ioerDATA is the institutional research data publication repository of the Leibniz Institute of Ecological Urban and Regional Development (IOER).",
+  "stats": "47 datasets · 1,808 files · 13,711 downloads",
+  "url": "https://data.fdz.ioer.de/",
+  "cx": "538.19"
+ },
+ {
+  "name": "IPGP Research Collection",
+  "meta": "France · since 2022",
+  "desc": "A repository for sharing and preserving research data and documents produced, collected and curated at the Institut de physique du globe de Paris (IPGP).",
+  "stats": "92 datasets · 3,063 files · 182K downloads",
+  "url": "https://dataverse.ipgp.fr/",
+  "cx": "506.55"
+ },
+ {
+  "name": "ISSDA Dataverse",
+  "meta": "Ireland · since 2025",
+  "desc": "The Irish Social Science Data Archive (ISSDA) is Ireland’s leading centre for quantitative data acquisition, preservation, and dissemination.",
+  "stats": "225 datasets · 1,379 files · 52,441 downloads",
+  "url": "https://issda.ucd.ie/",
+  "cx": "482.72"
+ },
+ {
+  "name": "Italian Institute of Technology (IIT)",
+  "meta": "Italy · since 2021",
+  "desc": "IIT Dataverse is the research data repository of Istituto Italiano di Tecnologia and has been launched in May 2021.",
+  "stats": "56 datasets · 20,192 files · 603.5K downloads",
+  "url": "https://dataverse.iit.it/",
+  "cx": "524.74"
+ },
+ {
+  "name": "Johns Hopkins Research Data Repository",
+  "meta": "USA · since 2013",
+  "desc": "The Johns Hopkins Research Data Repository is an open access repository for Johns Hopkins researchers to share their research data.",
+  "stats": "",
+  "url": "https://archive.data.jhu.edu/",
+  "cx": "287.17"
+ },
+ {
+  "name": "JPL Open Repository",
+  "meta": "USA · since 2022",
+  "desc": "The JPL Open Repository (JOR), replaces the JPL Technical Report Server (TRS) in 2023, is a repository for digital copies of technical publications authored by JPL employees.",
+  "stats": "48,742 datasets · 49,400 files · 824.6K downloads",
+  "url": "https://dataverse.jpl.nasa.gov/",
+  "cx": "171.74"
+ },
+ {
+  "name": "Jülich DATA",
+  "meta": "Germany · since 2020",
+  "desc": "Jülich DATA is the institutional research data repositorium made at Forschungszentrum Jülich.",
+  "stats": "661 datasets · 29,091 files · 567.8K downloads",
+  "url": "https://data.fz-juelich.de/",
+  "cx": "517.81"
+ },
+ {
+  "name": "KEEN Data Management Platform",
+  "meta": "Germany · since 2021",
+  "desc": "The KEEN Data Management Platform is a common central Data Management and Storage Platform for KEEN project.",
+  "stats": "25 datasets · 30,602 files · 424.9K downloads",
+  "url": "https://infraverse.zih.tu-dresden.de/",
+  "cx": "538.08"
+ },
+ {
+  "name": "KU Leuven RDR",
+  "meta": "Belgium · since 2022",
+  "desc": "RDR is the institutional research data repository created by KU Leuven in collaboration with LIBIS and Dataverse to help its researchers publish and share their research data.",
+  "stats": "969 datasets · 207.2K files · 4.1M downloads",
+  "url": "https://rdr.kuleuven.be/",
+  "cx": "513.06"
+ },
+ {
+  "name": "Libra Data",
+  "meta": "USA · since 2016",
+  "desc": "LibraData is a place for UVA researchers to share data publicly, and is part of the Libra Scholarly Repository suite of services which includes works of UVA scholarship such as articles, books, the…",
+  "stats": "546 datasets · 59,168 files · 2.6M downloads",
+  "url": "https://dataverse.lib.virginia.edu/",
+  "cx": "281.92"
+ },
+ {
+  "name": "Lithuanian Data Archive for Social Sciences and Humanities (LiDA)",
+  "meta": "Lithuania · since 2021",
+  "desc": "Lithuanian Data Archive for Social Sciences and Humanities (LiDA) is a virtual digital infrastructure for data acquisition, long-term preservation and dissemination.",
+  "stats": "647 datasets · 2,913 files · 88,349 downloads",
+  "url": "https://lida.dataverse.lt/",
+  "cx": "566.44"
+ },
+ {
+  "name": "LORE - LIST Open Repository",
+  "meta": "Luxembourg · since 2025",
+  "desc": "LORE (LIST Open Repository) is the institutional research repository of the Luxembourg Institute of Science and Technology.",
+  "stats": "6,429 datasets · 47 files · 282 downloads",
+  "url": "https://lore.list.lu/",
+  "cx": "516.96"
+ },
+ {
+  "name": "Maine Dataverse Network",
+  "meta": "USA · since 2013",
+  "desc": "A service brought to you by the ACG@UMaine.",
+  "stats": "",
+  "url": "https://dataverse.acg.maine.edu/dvn/",
+  "cx": "309.24"
+ },
+ {
+  "name": "MBLWHOI Library Dataverse",
+  "meta": "USA · since 2025",
+  "desc": "MBLWHOI Library Dataverse is operated by Woods Hole Oceanographic Institution Data Library and Archive.",
+  "stats": "40 datasets · 6,396 files · 62,332 downloads",
+  "url": "https://dataverse.whoi.edu/",
+  "cx": "303.75"
+ },
+ {
+  "name": "MELDATA",
+  "meta": "Lebanon · since 2019",
+  "desc": "The Dataverse portal of the International Center for Agricultural Research in Dry Ares.",
+  "stats": "627 datasets · 4,836 files · 104.4K downloads",
+  "url": "https://data.mel.cgiar.org/",
+  "cx": "598.6"
+ },
+ {
+  "name": "Ministerio de las Culturas, las Artes y los Saberes",
+  "meta": "Colombia · since 2026",
+  "desc": "The dataverse repository was set up to manage data products of the collaborative research of the Ministerio de las Culturas, las Artes y los saberes (https://www.mincultura.gov.co/).",
+  "stats": "126 datasets · 1,892 files · 16,461 downloads",
+  "url": "https://investigacionartes.mincultura.gov.co/",
+  "cx": "294.23"
+ },
+ {
+  "name": "NIE Data Repository",
+  "meta": "Singapore · since 2019",
+  "desc": "NIE Data Repository is the institutional open access research data repository for National Institute of Education, Singapore.",
+  "stats": "358 datasets · 6,231 files · 4,676 downloads",
+  "url": "https://researchdata.nie.edu.sg/",
+  "cx": "788"
+ },
+ {
+  "name": "NIOZ Dataverse",
+  "meta": "Netherlands · since 2020",
+  "desc": "Open access repository for marine research data collected, processed and published by the Royal Netherlands Institute for Sea Research",
+  "stats": "",
+  "url": "https://dataverse.nioz.nl/",
+  "cx": "513.29"
+ },
+ {
+  "name": "NYCU Dataverse",
+  "meta": "Taiwan (ROC) · since 2022",
+  "desc": "NYCU Dataverse is the institutional research data repository of the National Yang Ming Chiao Tung University.",
+  "stats": "295 datasets · 6,878 files · 70,181 downloads",
+  "url": "https://dataverse.lib.nycu.edu.tw/",
+  "cx": "836.11"
+ },
+ {
+  "name": "ODISSEI Portal",
+  "meta": "Netherlands · since 2022",
+  "desc": "ODISSEI (Open Data Infrastructure for Social Science and Economic Innovations) is the Dutch national research infrastructure for the social sciences in the Netherlands.",
+  "stats": "11,292 datasets · 0 files · 0 downloads",
+  "url": "https://portal.odissei.nl/",
+  "cx": "513.72"
+ },
+ {
+  "name": "Open Data @ UCLouvain",
+  "meta": "Belgium · since 2019",
+  "desc": "Université catholique de Louvain - Belgium",
+  "stats": "434 datasets · 29,057 files · 7.2M downloads",
+  "url": "https://dataverse.uclouvain.be/",
+  "cx": "512.82"
+ },
+ {
+  "name": "Open Forest Data",
+  "meta": "Poland · since 2020",
+  "desc": "Podlasie digital repository of natural science data",
+  "stats": "79,993 datasets · 26,506 files · 961.6K downloads",
+  "url": "https://dataverse.openforestdata.pl/",
+  "cx": "566.3"
+ },
+ {
+  "name": "osnaData",
+  "meta": "Germany · since 2021",
+  "desc": "osnaData, the institutional research data repository of the Osnabrück University.",
+  "stats": "85 datasets · 4,718 files · 138.7K downloads",
+  "url": "https://osnadata.ub.uni-osnabrueck.de/",
+  "cx": "522.35"
+ },
+ {
+  "name": "PAPYRUS",
+  "meta": "Colombia · since 2022",
+  "desc": "Papyrus is a multidisciplinary data repository, which houses the scientific data sets of research projects carried out by the Colombian institutions belonging to the Colombia Consortium, whose purp…",
+  "stats": "267 datasets · 1,114 files · 18,676 downloads",
+  "url": "https://papyrus-datos.co/",
+  "cx": "293.62"
+ },
+ {
+  "name": "Peking University",
+  "meta": "China · since 2014",
+  "desc": "Peking University Open Research Data Platform",
+  "stats": "",
+  "url": "https://opendata.pku.edu.cn/",
+  "cx": "823.07"
+ },
+ {
+  "name": "POLEN DataHub",
+  "meta": "Portugal · since 2022",
+  "desc": "POLEN DataHub Repository is provided by FCCN, digital services FCT – Fundação para a Ciência e Tecnologia, with the aim of promoting the openness and sharing of data resulting from funded research,…",
+  "stats": "84 datasets · 9,737 files · 344.7K downloads",
+  "url": "https://datahub.polen.fccn.pt/",
+  "cx": "474.6"
+ },
+ {
+  "name": "PolyU Research Data Repository",
+  "meta": "Hong Kong · since 2024",
+  "desc": "The PolyU Research Data Repository is an open-access repository for PolyU researchers to store, manage, and share their valuable research data.",
+  "stats": "27 datasets · 341 files · 185.1K downloads",
+  "url": "https://researchdata.lib.polyu.edu.hk/",
+  "cx": "817.17"
+ },
+ {
+  "name": "Pontificia Universidad Católica del Perú",
+  "meta": "Peru · since 2019",
+  "desc": "El Instituto de Opinión Pública de la Pontificia Universidad Católica del Perú (IOP) se creó a finales del 2005 con la finalidad de generar un mayor conocimiento acerca de los fenómenos que interes…",
+  "stats": "845 datasets · 42,372 files · 166.4K downloads",
+  "url": "https://datos.pucp.edu.pe/",
+  "cx": "285.89"
+ },
+ {
+  "name": "QDR Main Collection",
+  "meta": "USA · since 2018",
+  "desc": "QDR curates, stores, preserves, publishes, and enables the download of digital data generated through qualitative and multi-method research in the social sciences.",
+  "stats": "240 datasets · 33,130 files · 1.4M downloads",
+  "url": "https://data.qdr.syr.edu/",
+  "cx": "288.51"
+ },
+ {
+  "name": "Recherche Data Gouv",
+  "meta": "France · since 2022",
+  "desc": "The Research Data Gouv platform is the national federated platform for open and shared research data serving the national scientific community.",
+  "stats": "7,312 datasets · 176.8K files · 9.4M downloads",
+  "url": "https://entrepot.recherche.data.gouv.fr/",
+  "cx": "505.92"
+ },
+ {
+  "name": "Redape - Repositório de Dados de Pesquisa da Embrapa",
+  "meta": "Brazil · since 2022",
+  "desc": "Redape - Embrapa Research Data Repository is an institutional data repository that aims to preserve and facilitate the retrieval of scientific data produced by the Brazilian Agricultural Research C…",
+  "stats": "",
+  "url": "https://redape.dados.embrapa.br/",
+  "cx": "369.23"
+ },
+ {
+  "name": "RepOD",
+  "meta": "Poland · since 2015",
+  "desc": "RepOD is a general-purpose repository for open research data, available to all members of the academic community in Poland.",
+  "stats": "4,686 datasets · 66,549 files · 784.4K downloads",
+  "url": "https://repod.icm.edu.pl/",
+  "cx": "558.39"
+ },
+ {
+  "name": "Repositorio de Datos Abiertos de Investigación (Redata)",
+  "meta": "Uruguay · since 2024",
+  "desc": "El Repositorio de Datos Abiertos de Investigación de Uruguay (Redata) busca incentivar la publicación y reutilización de los resultados de datos de investigaciones nacionales de cualquier área o di…",
+  "stats": "94 datasets · 2,772 files · 117K downloads",
+  "url": "https://redata.anii.org.uy/",
+  "cx": "344.23"
+ },
+ {
+  "name": "Repositorio de Datos Académicos RDA-UNR",
+  "meta": "Argentina · since 2022",
+  "desc": "El Repositorio de Datos Académicos UNR (RDA-UNR) permite compartir, archivar, acceder, explorar y citar los datos de investigación gestionados por los docentes, investigadores y alumnos de la UNR,…",
+  "stats": "70 datasets · 1,562 files · 19,638 downloads",
+  "url": "https://dataverse.unr.edu.ar/",
+  "cx": "331.57"
+ },
+ {
+  "name": "Repositorio de datos de investigación de la Universidad de Chile",
+  "meta": "Chile · since 2019",
+  "desc": "El Repositorio de datos de investigación de la Universidad de Chile conserva, difunde y proporciona acceso a los datos de investigación generadas por sus académicos e investigadores, con el fin de…",
+  "stats": "212 datasets · 5,438 files · 254.1K downloads",
+  "url": "https://datos.uchile.cl/",
+  "cx": "303.7"
+ },
+ {
+  "name": "Repositorio de Datos de Investigación de la Universidad Nacional de La Plata",
+  "meta": "Argentina · since 2023",
+  "desc": "El Repositorio de Datos de Investigación de la Universidad Nacional de La Plata es una plataforma en línea dedicada a la organización y difusión de datos de investigación para toda la comunidad aca…",
+  "stats": "25 datasets · 936 files · 8,896 downloads",
+  "url": "https://datos.unlp.edu.ar/",
+  "cx": "339.05"
+ },
+ {
+  "name": "Repositorio de datos de Investigación UdeA",
+  "meta": "Colombia · since 2024",
+  "desc": "The Research Data Management System (GDI) is a service provided by the Library System and the Vice-Rectorate for Research of the University of Antioquia, designed specifically for researchers and o…",
+  "stats": "",
+  "url": "https://datosdeinvestigacion.udea.edu.co/",
+  "cx": "290.03"
+ },
+ {
+  "name": "Repositorio de Datos de Investigación Universidad del Rosario",
+  "meta": "Colombia · since 2019",
+  "desc": "Explore research data from Universidad del Rosario affiliated researchers.",
+  "stats": "",
+  "url": "https://research-data.urosario.edu.co/",
+  "cx": "294.24"
+ },
+ {
+  "name": "Repositorio de Datos de Investigación USACH",
+  "meta": "Chile · since 2023",
+  "desc": "Plataforma para que las personas investigadoras afiliadas a la Universidad de Santiago de Chile compartan, gestionen y difundan los datos de investigación, tanto para la comunidad interna como exte…",
+  "stats": "33 datasets · 382 files · 7,331 downloads",
+  "url": "https://datos.usach.cl/",
+  "cx": "303.66"
+ },
+ {
+  "name": "Repositorio de datos de la Universidad de Concepción",
+  "meta": "Chile · since 2022",
+  "desc": "El repositorio de Datos de la Universidad de Concepción, tiene como objetivo conservar, visibilizar y poner a disposición los datos y/o complementos de información utilizada en los proyectos de inv…",
+  "stats": "19 datasets · 94 files · 2,213 downloads",
+  "url": "https://datav.udec.cl/",
+  "cx": "297.12"
+ },
+ {
+  "name": "Repositorio de Datos de la Universidad del Pacífico (DatasetsUP)",
+  "meta": "Peru · since 2022",
+  "desc": "El Repositorio de Datos de Investigación (Datasets UP) de la Universidad del Pacífico es una plataforma que contiene conjuntos de datos generados o utilizados por nuestros investigadores en la real…",
+  "stats": "39 datasets · 146 files · 1,946 downloads",
+  "url": "https://datasets.up.edu.pe/",
+  "cx": "285.97"
+ },
+ {
+  "name": "Repositorio de Datos Pontificia Universidad Javeriana",
+  "meta": "Colombia · since 2024",
+  "desc": "Pontificia Universidad Javeriana&#x27;s Research Data Repository preserves, disseminates and gives access to research data generated by its academics and researchers.",
+  "stats": "",
+  "url": "https://dataverse.javeriana.edu.co/",
+  "cx": "294.26"
+ },
+ {
+  "name": "Repositorio de Datos Universidad Distrital Francisco José de Caldas",
+  "meta": "Colombia · since 2024",
+  "desc": "El Repositorio de Datos de Investigación de la Universidad Distrital Francisco José de Caldas (REDI) es un espacio digital diseñado para compartir, preservar y promover los resultados de las invest…",
+  "stats": "3 datasets · 8 files · 131 downloads",
+  "url": "https://datosinvestigacion.udistrital.edu.co/",
+  "cx": "294.18"
+ },
+ {
+  "name": "Repositorio TECdatos",
+  "meta": "Costa Rica · since 2024",
+  "desc": "El Repositorio de Datos de Investigación del Tecnológico de Costa Rica, se ha implementado con el propósito de preservar, difundir y proporcionar acceso a los datos de investigación generados por l…",
+  "stats": "63 datasets · 376 files · 4,158 downloads",
+  "url": "https://dataverse.tec.ac.cr/",
+  "cx": "266.91"
+ },
+ {
+  "name": "Repositório de Dados de Pesquisa da UFABC",
+  "meta": "Brazil · since 2018",
+  "desc": "",
+  "stats": "",
+  "url": "https://dataverse.ufabc.edu.br/",
+  "cx": "370.75"
+ },
+ {
+  "name": "Repositório de Dados de Pesquisa do ILEEL",
+  "meta": "Brazil · since 2019",
+  "desc": "Research data repository of Institute of Linguistics and Literature / Federal University of Uberlandia",
+  "stats": "",
+  "url": "https://dataverse.ileel.ufu.br/",
+  "cx": "365.86"
+ },
+ {
+  "name": "Repositórios Piloto da Rede Nacional de Ensino e Pesquisa",
+  "meta": "Brazil · since 2019",
+  "desc": "",
+  "stats": "0 datasets · 0 files · 0 downloads",
+  "url": "https://dadosabertos.rnp.br/",
+  "cx": "380.07"
+ },
+ {
+  "name": "Reposítorio SoilData",
+  "meta": "Brazil · since 2023",
+  "desc": "SoilData is the largest Brazilian soil data repository!",
+  "stats": "305 datasets · 146 files · 15,024 downloads",
+  "url": "https://repositorio.soildata.mapbiomas.org/",
+  "cx": "349.07"
+ },
+ {
+  "name": "RODBUCK UKEN",
+  "meta": "Poland · since 2023",
+  "desc": "RODBUK Cracow Open Research Data Repository enables University of the National Education Commission researchers and doctoral students pursuing research projects to deposit, archive and make publicl…",
+  "stats": "11 datasets · 195 files · 1,558 downloads",
+  "url": "https://uken.rodbuk.pl/",
+  "cx": "555.3"
+ },
+ {
+  "name": "RODBUK",
+  "meta": "Poland · since 2023",
+  "desc": "RODBUK Cracow Open Research Data Repository was founded on the initiative of Board of Directors of the Cracow Library Group.",
+  "stats": "0 datasets · 0 files · 0 downloads",
+  "url": "https://rodbuk.pl/",
+  "cx": "555.3"
+ },
+ {
+  "name": "RODBUK AGH",
+  "meta": "Poland · since 2023",
+  "desc": "RODBUK Cracow Open Research Data Repository enables AGH University of Krakow researchers, doctoral students and postdoctoral fellows pursuing research projects to deposit, archive and make publicly…",
+  "stats": "449 datasets · 16,078 files · 84,139 downloads",
+  "url": "https://agh.rodbuk.pl/",
+  "cx": "555.34"
+ },
+ {
+  "name": "RODBUK PK",
+  "meta": "Poland · since 2023",
+  "desc": "RODBUK Cracow Open Research Data Repository of Cracow University of Technology is used to collect, store and publicly share research data created during scientific works and research projects carri…",
+  "stats": "63 datasets · 250 files · 3,234 downloads",
+  "url": "https://pk.rodbuk.pl/",
+  "cx": "555.4"
+ },
+ {
+  "name": "RODBUK UEK",
+  "meta": "Poland · since 2023",
+  "desc": "RODBUK Cracow Open Research Data Repository of the Krakow University of Economics collects, archives and makes available in open access research data created during scientific works and research pr…",
+  "stats": "51 datasets · 155 files · 1,832 downloads",
+  "url": "https://uek.rodbuk.pl/",
+  "cx": "555.43"
+ },
+ {
+  "name": "RODBUK UJ",
+  "meta": "Poland · since 2023",
+  "desc": "RODBUK Cracow Open Research Data Repository enables Jagiellonian University researchers, doctoral students and postdoctoral fellows pursuing research projects to deposit, archive and make publicly…",
+  "stats": "1,038 datasets · 22,363 files · 68,514 downloads",
+  "url": "https://uj.rodbuk.pl/",
+  "cx": "555.34"
+ },
+ {
+  "name": "RSU Dataverse",
+  "meta": "Latvia · since 2020",
+  "desc": "The Riga Stradins University Research Data Repository preserves, disseminates, and provides access to research data generated by its RSU scholars and researchers, in order to give visibility to suc…",
+  "stats": "202 datasets · 1,746 files · 26,401 downloads",
+  "url": "https://dataverse.rsu.lv/",
+  "cx": "566.82"
+ },
+ {
+  "name": "Sano",
+  "meta": "Poland · since 2025",
+  "desc": "The Dataverse instance of Sano Centre for Computational Medicine",
+  "stats": "4 datasets · 2,554 files · 2,855 downloads",
+  "url": "https://sano.rodbuk.pl/",
+  "cx": "555.34"
+ },
+ {
+  "name": "SciELO Data",
+  "meta": "Brazil · since 2020",
+  "desc": "SciELO Data is a multidisciplinary repository for deposition, preservation and dissemination of research data from articles submitted and approved for publication, already published in SciELO Netwo…",
+  "stats": "",
+  "url": "https://data.scielo.org/",
+  "cx": "370.42"
+ },
+ {
+  "name": "SODHA",
+  "meta": "Belgium · since 2019",
+  "desc": "The federal Belgian data archive for social sciences and the (digital) humanities!",
+  "stats": "",
+  "url": "https://www.sodha.be/",
+  "cx": "512.1"
+ },
+ {
+  "name": "Tecnológico de Monterrey Data Hub",
+  "meta": "Mexico · since 2021",
+  "desc": "The Tecnológico de Monterrey&#x27;s Data Hub offers Open Data generated by our researchers and other initiatives.",
+  "stats": "",
+  "url": "https://datahub.tec.mx/",
+  "cx": "221.42"
+ },
+ {
+  "name": "Texas Data Repository Dataverse",
+  "meta": "USA · since 2016",
+  "desc": "A statewide archive of research data from Texas Digital Library (TDL) member institutions.",
+  "stats": "",
+  "url": "https://dataverse.tdl.org/",
+  "cx": "228.46"
+ },
+ {
+  "name": "The Henryk Niewodniczański Institute of Nuclear Physics Polish Academy of Sciences",
+  "meta": "Poland · since 2025",
+  "desc": "The RODBUK Cracow Open Research Data Repository at the Henryk Niewodniczański Institute of Nuclear Physics Polish Academy of Sciences is intended for collecting, storing and public sharing of resea…",
+  "stats": "107 datasets · 536 files · 7,381 downloads",
+  "url": "https://ifj.rodbuk.pl/",
+  "cx": "555.25"
+ },
+ {
+  "name": "TRR170-DB",
+  "meta": "Germany · since 2020",
+  "desc": "The TRR170-DB was set up to manage data products of the collaborative research center TRR 170 &#x27;Late Accretion onto Terrestrial Planets&#x27; (https://www.trr170-lateaccretion.de/).",
+  "stats": "157 datasets · 2,160 files · 61,422 downloads",
+  "url": "https://planetary-data-portal.org/",
+  "cx": "537.1"
+ },
+ {
+  "name": "TUDOdata",
+  "meta": "Germany · since 2024",
+  "desc": "TUDOdata is the central research data repository of TU Dortmund University.",
+  "stats": "278 datasets · 31,592 files · 431.1K downloads",
+  "url": "https://data.tu-dortmund.de/",
+  "cx": "520.58"
+ },
+ {
+  "name": "UaRD — National Research Data Repository (Національний репозитарій дослідницьких даних)",
+  "meta": "Ukraine · since 2026",
+  "desc": "",
+  "stats": "",
+  "url": "https://uard.dntb.gov.ua/",
+  "cx": "584.79"
+ },
+ {
+  "name": "UC Berkeley Library Dataverse",
+  "meta": "USA · since 2024",
+  "desc": "All data in the UC Berkeley Library Dataverse has been acquired and licensed by the library for use by UC Berkeley and Lawrence Berkeley National Lab students, faculty, and staff.",
+  "stats": "261 datasets · 45,319 files · 48,487 downloads",
+  "url": "https://datasets.lib.berkeley.edu/",
+  "cx": "160.39"
+ },
+ {
+  "name": "UCB Research Data Repository",
+  "meta": "Bolivia · since 2026",
+  "desc": "The UCB Research Data Repository is an institutional infrastructure designed to support the management, preservation, publication, and dissemination of research data produced by the Universidad Cat…",
+  "stats": "",
+  "url": "https://dataverse.ucb.edu.bo/",
+  "cx": "310.8"
+ },
+ {
+  "name": "UCLA Dataverse",
+  "meta": "USA · since 2019",
+  "desc": "UCLA Dataverse allows for the sharing and storage of data from UCLA research.",
+  "stats": "485 datasets · 28,886 files · 393.8K downloads",
+  "url": "https://dataverse.ucla.edu/",
+  "cx": "170.99"
+ },
+ {
+  "name": "UD Dataverse",
+  "meta": "USA · since 2026",
+  "desc": "UD Dataverse is the institutional research data repository for the University of Delaware.",
+  "stats": "30 datasets · 1,763 files · 16,470 downloads",
+  "url": "https://dataverse.udel.edu/",
+  "cx": "289.58"
+ },
+ {
+  "name": "ULiège Open Data Repository",
+  "meta": "Belgium · since 2023",
+  "desc": "The ULiège Dataverse is the ULiège institutional open data sharing repository, used by ULiège researchers to share datasets with the global scientific community, according to the FAIR data principles.",
+  "stats": "69 datasets · 30,338 files · 939.9K downloads",
+  "url": "https://dataverse.uliege.be/",
+  "cx": "515.49"
+ },
+ {
+  "name": "UNB Libraries Dataverse",
+  "meta": "Canada · since 2017",
+  "desc": "UNB Dataverse is repository for research data collected by researchers and organizations primarily affiliated with the University of New Brunswick.",
+  "stats": "129 datasets · 1,415 files · 66,924 downloads",
+  "url": "https://dataverse.lib.unb.ca/",
+  "cx": "314.87"
+ },
+ {
+  "name": "UNC Dataverse",
+  "meta": "USA · since 2008",
+  "desc": "Open for all researchers worldwide from all disciplines to deposit data.",
+  "stats": "",
+  "url": "https://dataverse.unc.edu/",
+  "cx": "280.41"
+ },
+ {
+  "name": "University of Physical Culture in Krakow",
+  "meta": "Poland · since 2023",
+  "desc": "",
+  "stats": "54 datasets · 334 files · 2,529 downloads",
+  "url": "https://akf.rodbuk.pl/",
+  "cx": "555.56"
+ },
+ {
+  "name": "University of Wroclaw",
+  "meta": "Poland · since 2025",
+  "desc": "RODBUK Cracow Open Research Data Repository of University of Wroclaw is used to collect, store and publicly share research data created during scientific works and research projects carried out by…",
+  "stats": "189 datasets · 995 files · 7,774 downloads",
+  "url": "https://uwr.rodbuk.pl/",
+  "cx": "547.32"
+ },
+ {
+  "name": "Università Ca’ Foscari Venezia Datarepository",
+  "meta": "Italy · since 2024",
+  "desc": "Ca’ Foscari University has welcomed a dynamic academic community for over 150 years in the heart of Venice.",
+  "stats": "47 datasets · 1,470 files · 9,235 downloads",
+  "url": "https://datarepository.unive.it/",
+  "cx": "534.24"
+ },
+ {
+  "name": "Università degli Studi di Milano",
+  "meta": "Italy · since 2019",
+  "desc": "The University of Milan is home to important research teams operating in the university&#x27;s extremely rich variety of scientific-disciplinary sectors.",
+  "stats": "760 datasets · 152.7K files · 1.5M downloads",
+  "url": "https://dataverse.unimi.it/",
+  "cx": "525.54"
+ },
+ {
+  "name": "USC Dataverse",
+  "meta": "USA · since 2025",
+  "desc": "The USC Dataverse is a partnership between the USC Libraries and the USC Center for Advanced Research Computing that allows for the sharing and storage of USC research data created by faculty, stud…",
+  "stats": "12 datasets · 477 files · 2,515 downloads",
+  "url": "https://dataverse.carc.usc.edu/",
+  "cx": "171.46"
+ },
+ {
+  "name": "VTTI",
+  "meta": "USA · since 2016",
+  "desc": "Transportation data repository maintained by the Virginia Tech Transportation Institute.",
+  "stats": "214 datasets · 1,649 files · 45,131 downloads",
+  "url": "https://dataverse.vtti.vt.edu/",
+  "cx": "276.68"
+ },
+ {
+  "name": "World Agroforestry - Research Data Repository",
+  "meta": "Kenya · since 2019",
+  "desc": "",
+  "stats": "649 datasets · 4,002 files · 107.7K downloads",
+  "url": "https://data.worldagroforestry.org/",
+  "cx": "602.26"
+ },
+ {
+  "name": "Wyoming Data Repository",
+  "meta": "USA · since 2024",
+  "desc": "The Wyoming Data Repository (WDR) is a service and platform offered by the University of Wyoming Libraries in collaboration with UW’s Advanced Research Computing Center (ARCC).",
+  "stats": "335 datasets · 1,757 files · 68,567 downloads",
+  "url": "https://dataverse.arcc.uwyo.edu/",
+  "cx": "206.72"
+ },
+ {
+  "name": "Yale Dataverse",
+  "meta": "USA · since 2023",
+  "desc": "Yale Dataverse is a data repository service for Yale University faculty, staff, students, and affiliates to share, preserve, and cite research data.",
+  "stats": "349 datasets · 31,695 files · 181.7K downloads",
+  "url": "https://dataverse.yale.edu/",
+  "cx": "297.44"
+ }
+]

@@ -1,0 +1,1 @@
+{"url": "https://osnadata.ub.uni-osnabrueck.de/", "name": "osnaData", "country": "Germany", "continent": "Europe", "since": 2021, "status": {"datasets": "fail", "version": "skipped", "files": "skipped", "downloads": "skipped", "monthly": "skipped"}, "err": {"datasets": "URLError:<urlopen error [Errno 101] Network is unreachable>"}}
